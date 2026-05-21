@@ -1,0 +1,33 @@
+loyakendra@gmail.com;
+estudiantedederecho2000@gmail.com;
+cristianjose412@gmail.com;
+tecnologinformatica38@gmail.com;
+mateonieves222@gmail.com;
+abachemartin18@gmail.com;
+dwightnarvaez11@gmail.com;
+dorisvalentina34@gmail.com;
+miguel20181564@gmail.com;
+ivangar.1904@gmail.com;
+carloscurbata3@gmail.com;
+ochoaefren16@gmail.com;
+apabon.ing@gmail.com;
+
+INSTALADOR DE VISUAL STUDIO
+https://code.visualstudio.com/
+
+LIBRERIA PARA DISEÑO CSS 
+BOOTSTRAP
+https://getbootstrap.com/
+
+https://bootstrapmade.com/
+
+https://developer.mozilla.org/en-US/
+
+HTML
+https://developer.mozilla.org/es/docs/Web/HTML
+
+CSS
+https://developer.mozilla.org/es/docs/Web/CSS
+
+JAVASCRIPT
+http://developer.mozilla.org/es/docs/Web/JavaScript
